@@ -1,0 +1,20 @@
+{
+  "name": "erica-agent",
+  "version": "1.0.0",
+  "description": "Erica — Tiffany operational twin (experimental replication)",
+  "main": "erica-poller.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node erica-poller.js",
+    "test": "mocha tests/**/*.test.js",
+    "lint": "node --check erica-poller.js autonomy/*.js",
+    "build": "echo 'no-build-step'",
+    "verify:env": "node tests/verify-env.js",
+    "verify:runtime": "node tests/verify-runtime.js",
+    "verify:all": "npm run lint && npm run test && npm run verify:env && npm run verify:runtime"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "mocha": "^10.2.0"
+  }
+}
